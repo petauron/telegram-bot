@@ -11,16 +11,16 @@
     "qa": "node ../tests/browser_qa.mjs"
   },
   "dependencies": {
-    "@radix-ui/react-select": "^2.4.1",
-    "lucide-react": "^0.468.0",
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
-    "react-is": "^19.2.7",
-    "recharts": "^3.10.1"
+    "@radix-ui/react-select": "^2.5.3",
+    "lucide-react": "^0.577.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-is": "^19.3.1",
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@vitejs/plugin-react": "6.0.5",
-    "playwright": "^1.55.0",
-    "vite": "8.3.5"
+    "@vitejs/plugin-react": "6.4.0",
+    "playwright": "^1.66.1",
+    "vite": "8.4.6"
   }
 }
